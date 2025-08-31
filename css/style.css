@@ -1,0 +1,50 @@
+body {
+    margin: 0;
+
+    background: url("../img/pattern.png");
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.5;
+    font-size: 18px;
+}
+
+.card {
+    width: 400px;
+    margin: 30px auto;
+    background-color: #fff;
+    box-shadow: 0 15px 20px #ccc;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.card-photo {
+    display: block;
+    width: 220px;
+    margin: 0 auto;
+    border-radius: 10%;
+
+}
+
+.card-title {
+    font-size: 30px;
+    text-align: center;
+    color: #78d829e1;
+
+}
+
+.card-text {
+    font-size: 20px;
+
+}
+
+.card-subtitle {
+    color: #828fd8;
+    font-size: 20px;
+
+    
+}
+
+.card-list{
+    padding-left: 0;
+    list-style-position: inside;
+    font-size: 16px;
+}
